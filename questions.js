@@ -1,17 +1,18 @@
 window.LISTENING_STUDY = {
   "study": "aws-listening-balanced84-20261122",
-  "release": "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e",
+  "release": "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee",
   "priorReleases": [
     "ca42f8b2b406302222064e2e204499295d11de08b6e92f51cbae0538845b55cc",
-    "2a55c493f6eed13b64792275d60d8c23f43abd7221d14bf291924790ce952c3c"
+    "2a55c493f6eed13b64792275d60d8c23f43abd7221d14bf291924790ce952c3c",
+    "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e"
   ],
   "questions": [
     {
       "id": "q_18c962b0b6d28590f03740ac",
       "subtype": "joint_direction_change_causes_multi_select",
       "format": "multiple_select",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 6 seconds in the supplied audio.\n\nThis is one continuous recording. In every option, you keep facing the same direction. Initially, the source is 1.65 m directly in front of you at ear level. The same sound is played at a fixed gain in every option. The moving person or source travels 1.5 m in a straight line in the stated direction throughout the recording, without reversing.",
-      "question": "Listen to the recording. Each option describes a separate possible scene. Which scenes could produce the same changes in sound direction as this recording? Select all that apply. Judge each option on its own; do not combine the selected scenes.",
+      "setup": "In every option, you keep facing the same direction. Initially, the source is 1.65 m directly in front of you at ear level. The same sound is played at a fixed gain in every option. The moving person or source travels 1.5 m in a straight line in the stated direction throughout the recording, without reversing.",
+      "question": "Listen to the recording. Each option describes a separate possible scene. Which scenes could produce the same changes in sound direction as this recording?",
       "instruction": "Return the letters of all correct options.",
       "options": [
         {
@@ -31,7 +32,7 @@ window.LISTENING_STUDY = {
           "text": "The source stays fixed while you move to your left without turning."
         }
       ],
-      "promptSha256": "a8aecb7fda3592d5b06d23dfa927c35be649433df2e7e6c65b0bec03922ef450",
+      "promptSha256": "93cf9baebf97df9af94f6ce890fd5eb10e02a29a1a12e34c051022d0647cbbc6",
       "directForA": false,
       "clips": [
         {
@@ -44,13 +45,16 @@ window.LISTENING_STUDY = {
           "sha256": "5ca8abc364a4d4d390bfc4ab0e72f307736926d88c1d313672e6d0b47605ef5c",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a8aecb7fda3592d5b06d23dfa927c35be649433df2e7e6c65b0bec03922ef450"
+      }
     },
     {
       "id": "q_9a3fb691e419ee2c307572dc",
       "subtype": "match_timed_movement_audio",
       "format": "single_choice",
-      "setup": "Each recording has its own timeline, starting at 0 seconds.\n\nEach candidate is one continuous recording. Initially, the source was 0.55 m directly in front of you at ear level. From 0 to 2.5 seconds, you moved 0.55 m toward the right of your initial facing direction while keeping your current heading. From 2.5 to 5 seconds, you turned your head 45 degrees to your left without changing position.",
+      "setup": "Initially, the source was 0.55 m directly in front of you at ear level. From 0 to 2.5 seconds, you moved 0.55 m toward the right of your initial facing direction while keeping your current heading. From 2.5 to 5 seconds, you turned your head 45 degrees to your left without changing position.",
       "question": "The source stayed fixed. Which recording matches the two movements shown on the timeline?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -63,7 +67,7 @@ window.LISTENING_STUDY = {
           "text": "Candidate 1"
         }
       ],
-      "promptSha256": "fbe0ed3bc5c17a1964a5ed5c6dcf8266f40a68b84f31e1eacab15e740d1babac",
+      "promptSha256": "bcea958ebbab7280d0eb1535e9014d69fbc735a419b7ab81b2038c07b6e6e375",
       "directForA": true,
       "clips": [
         {
@@ -88,13 +92,16 @@ window.LISTENING_STUDY = {
           "start_s": 5.0,
           "end_s": 10.0
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "fbe0ed3bc5c17a1964a5ed5c6dcf8266f40a68b84f31e1eacab15e740d1babac"
+      }
     },
     {
       "id": "q_4f6d26fe88747db6732d38fb",
       "subtype": "infer_translation",
       "format": "single_choice",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "The source stayed fixed. You moved in a straight line at the same height without turning. You did not move diagonally. Recording 1 is before the move; Recording 2 is after. In which direction did you move?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -115,7 +122,7 @@ window.LISTENING_STUDY = {
           "text": "Straight backward"
         }
       ],
-      "promptSha256": "245a7fc28bc73fdbcd2bad020e72a91af146312ea9692214fbb84d061e3d0063",
+      "promptSha256": "a956f37843d598ef5548d7017b240ad7e9e1b8ceb5aedbd0abc9f0a09cd1a41c",
       "directForA": false,
       "clips": [
         {
@@ -140,17 +147,20 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "245a7fc28bc73fdbcd2bad020e72a91af146312ea9692214fbb84d061e3d0063"
+      }
     },
     {
       "id": "q_9ee91eff13132403b48181c0",
       "subtype": "compensate_head_turn",
       "format": "judgment",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "You turned your head 90 degrees to your right without changing position. Recording 1 is before the turn; Recording 2 is after. The source may have stayed still or moved between Recording 1 and Recording 2. Can your head turn alone explain the sound directions in Recording 1 and Recording 2?",
       "instruction": "Answer only Yes or No.",
       "options": [],
-      "promptSha256": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309",
+      "promptSha256": "e66615fb4355e2cbeef1837fc2da3421c5611225dc1d0fda39d11e663e7984de",
       "directForA": false,
       "clips": [
         {
@@ -175,13 +185,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309"
+      }
     },
     {
       "id": "q_58446713da793f9c5c0b8937",
       "subtype": "translation_range_change",
       "format": "single_choice",
-      "setup": "The supplied audio contains two separate static observations. You moved 3.7 metres between the recordings. Loudness depends only on the distance between you and the sound source.",
+      "setup": "You moved 3.7 m between the recordings. Loudness depends only on the distance between you and the sound source.",
       "question": "The source stayed in one place. Recording 1 was made before you moved and Recording 2 after. Compared with Recording 1, is the source closer, farther away, or at about the same distance from you in Recording 2?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -198,7 +211,7 @@ window.LISTENING_STUDY = {
           "text": "Closer"
         }
       ],
-      "promptSha256": "0c7cd94fd5344f5cc89754743cb1538660d1f42a9642e3dab43413905cff9519",
+      "promptSha256": "e71dbd64fdd86347d7a54d2cc753dfc7541b34334d70488754495f0f23db3118",
       "directForA": false,
       "clips": [
         {
@@ -223,13 +236,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "0c7cd94fd5344f5cc89754743cb1538660d1f42a9642e3dab43413905cff9519"
+      }
     },
     {
       "id": "q_655282a3896fc113ead8f0ae",
       "subtype": "source_direction_change",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 8 seconds in the supplied audio.\n\nThis is one continuous recording. Consider the direction above or below you.",
+      "setup": "Consider the direction above or below you.",
       "question": "Your position and facing direction stay fixed. How does the sound source's direction change during the recording?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -246,7 +262,7 @@ window.LISTENING_STUDY = {
           "text": "remains unchanged"
         }
       ],
-      "promptSha256": "97430d559f3d7e2319141b1c750b961a3e16dc9efadf3aa3a56c77cf8e1c65a2",
+      "promptSha256": "c1a7339f78881b53814b09fb75ed58422affa963e0bac211a4d69adeb2143f05",
       "directForA": false,
       "clips": [
         {
@@ -259,13 +275,16 @@ window.LISTENING_STUDY = {
           "sha256": "5e07686fc3aa36744a1f23d802f637836c6b8a70813aeca07c686dc31309268d",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "97430d559f3d7e2319141b1c750b961a3e16dc9efadf3aa3a56c77cf8e1c65a2"
+      }
     },
     {
       "id": "q_78987b6e30fb93aea1ed02be",
       "subtype": "match_joint_motion_audio",
       "format": "single_choice",
-      "setup": "Each candidate is one continuous recording.",
+      "setup": "",
       "question": "Initially, the source is 0.65 m directly in front of you at ear level. You stay in the same position and turn your head 90 degrees to your right. At the same time, the source moves 45 degrees around you in the same direction as your turn, staying at the same height and distance from you. Both movements happen at steady speeds throughout each candidate recording. Which candidate recording, Candidate 1 or Candidate 2, matches what you would hear during these movements?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -278,7 +297,7 @@ window.LISTENING_STUDY = {
           "text": "Candidate 2"
         }
       ],
-      "promptSha256": "ea5fb75abd9076b3285b36931cfc8f1c5d55926744fae73127fdcb5c8e8806d6",
+      "promptSha256": "25defd12e3216c88d165fac259c75e81558c7aeafca68e40f922654e522f3844",
       "directForA": false,
       "clips": [
         {
@@ -303,13 +322,16 @@ window.LISTENING_STUDY = {
           "start_s": 5.0,
           "end_s": 10.0
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ea5fb75abd9076b3285b36931cfc8f1c5d55926744fae73127fdcb5c8e8806d6"
+      }
     },
     {
       "id": "q_96f002ecd60dfa3eaba96726",
       "subtype": "static_left_right",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 4 seconds in the supplied audio.\n\nThe sound source remains stationary throughout the recording.",
+      "setup": "The sound source remains stationary throughout the recording.",
       "question": "Is the sound source on your left or on your right?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -322,7 +344,7 @@ window.LISTENING_STUDY = {
           "text": "Left"
         }
       ],
-      "promptSha256": "eadefbd41bf7059bd9e6c310ea4367caad27ae44f6c0f7a366404021be6988f0",
+      "promptSha256": "433ad278e99589a7177f51fad187cc997753c0d210c2391dff19f84c4c1936f1",
       "directForA": true,
       "clips": [
         {
@@ -335,13 +357,16 @@ window.LISTENING_STUDY = {
           "sha256": "c2b5b7e3e41686d8779aefadc2b5f604b28b03ef7acfb73ce6f07d566a21e185",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "eadefbd41bf7059bd9e6c310ea4367caad27ae44f6c0f7a366404021be6988f0"
+      }
     },
     {
       "id": "q_65ca22fa5da0988b5a176557",
       "subtype": "source_direction_change",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 8 seconds in the supplied audio.\n\nThis is one continuous recording.",
+      "setup": "",
       "question": "Your position and facing direction stay fixed. How does the sound source's direction change during the recording?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -358,7 +383,7 @@ window.LISTENING_STUDY = {
           "text": "from left to right"
         }
       ],
-      "promptSha256": "9f82408bad974c9cafcdace8c2ff52fc782388edcd660c50bd08265c3e1fdf68",
+      "promptSha256": "789d7987d2f49e3bada26a54e66a034166c834921a20f9a01dda772ee3668445",
       "directForA": false,
       "clips": [
         {
@@ -371,13 +396,16 @@ window.LISTENING_STUDY = {
           "sha256": "b2d9cc0e16f2ddb91d48cc334da7d9165bd0da6085db8b7c9c5ee232f9f888c9",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "9f82408bad974c9cafcdace8c2ff52fc782388edcd660c50bd08265c3e1fdf68"
+      }
     },
     {
       "id": "q_3ea2c53f9ee8453bfc32884c",
       "subtype": "translation_range_change",
       "format": "single_choice",
-      "setup": "The supplied audio contains two separate static observations. You moved 3.7 metres between the recordings. Loudness depends only on the distance between you and the sound source.",
+      "setup": "You moved 3.7 m between the recordings. Loudness depends only on the distance between you and the sound source.",
       "question": "The source stayed in one place. Recording 1 was made before you moved and Recording 2 after. Compared with Recording 1, is the source closer, farther away, or at about the same distance from you in Recording 2?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -394,7 +422,7 @@ window.LISTENING_STUDY = {
           "text": "Farther away"
         }
       ],
-      "promptSha256": "3be6a7fd849922b9b43f32d1534784d3a3fc7817425a33989d54be572c9977ad",
+      "promptSha256": "0099b6d6daf6ef55f4c5030158bd219d01713edd42bd802c3561526b6f001de8",
       "directForA": true,
       "clips": [
         {
@@ -419,14 +447,17 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "3be6a7fd849922b9b43f32d1534784d3a3fc7817425a33989d54be572c9977ad"
+      }
     },
     {
       "id": "q_1a6abd3dc49c7a1ed99cb2c9",
       "subtype": "joint_direction_change_causes_multi_select",
       "format": "multiple_select",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 6 seconds in the supplied audio.\n\nThis is one continuous recording. In every option, you stay in the same place, and the source stays at ear level, 0.55 m from you. Each option is a separate scene in which the source starts directly in front of you. In each scene, only the stated movement happens: a steady 60-degree turn or circular movement lasting the whole recording.",
-      "question": "Listen to the recording. Each option describes a separate possible scene. Which scenes could produce the same changes in sound direction as this recording? Select all that apply. Judge each option on its own; do not combine the selected scenes.",
+      "setup": "In every option, you stay in the same place, and the source stays at ear level, 0.55 m from you. Each option is a separate scene in which the source starts directly in front of you. In each scene, only the stated movement happens: a steady 60-degree turn or circular movement lasting the whole recording.",
+      "question": "Listen to the recording. Each option describes a separate possible scene. Which scenes could produce the same changes in sound direction as this recording?",
       "instruction": "Return the letters of all correct options.",
       "options": [
         {
@@ -446,7 +477,7 @@ window.LISTENING_STUDY = {
           "text": "The source stays fixed while you turn your head to the left."
         }
       ],
-      "promptSha256": "a4db78120ccc46fe58523b8597bdd4e35b3d82adec41b002225675b55be542e3",
+      "promptSha256": "2d2af7a69a5f6c1dd2299c3f5ee5561c42e761224f6e0e1001f5119c7f0ab012",
       "directForA": false,
       "clips": [
         {
@@ -459,17 +490,20 @@ window.LISTENING_STUDY = {
           "sha256": "e2e33d2522bf35de6d8e3d3f6bd2189e4bc8ffc7a9fdf999db726295a181814a",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a4db78120ccc46fe58523b8597bdd4e35b3d82adec41b002225675b55be542e3"
+      }
     },
     {
       "id": "q_baca061cb1570a27e2d49881",
       "subtype": "compensate_head_turn",
       "format": "judgment",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "You turned your head 90 degrees to your left without changing position. Recording 1 is before the turn; Recording 2 is after. The source may have stayed still or moved between Recording 1 and Recording 2. Can your head turn alone explain the sound directions in Recording 1 and Recording 2?",
       "instruction": "Answer only Yes or No.",
       "options": [],
-      "promptSha256": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8",
+      "promptSha256": "8ba8becbf7a8fcd216a828754116ac64c7babbf5580024c22804b3297910da25",
       "directForA": true,
       "clips": [
         {
@@ -494,13 +528,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8"
+      }
     },
     {
       "id": "q_3cd30ff322d67bf1aea4c047",
       "subtype": "source_direction_change",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 8 seconds in the supplied audio.\n\nThis is one continuous recording.",
+      "setup": "",
       "question": "Your position and facing direction stay fixed. How does the sound source's direction change during the recording?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -517,7 +554,7 @@ window.LISTENING_STUDY = {
           "text": "from left to right"
         }
       ],
-      "promptSha256": "9f82408bad974c9cafcdace8c2ff52fc782388edcd660c50bd08265c3e1fdf68",
+      "promptSha256": "789d7987d2f49e3bada26a54e66a034166c834921a20f9a01dda772ee3668445",
       "directForA": true,
       "clips": [
         {
@@ -530,13 +567,16 @@ window.LISTENING_STUDY = {
           "sha256": "a21ee9b7c55df573de5125b869d5507b488266cdaa63f57c564ffd93b596760d",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "9f82408bad974c9cafcdace8c2ff52fc782388edcd660c50bd08265c3e1fdf68"
+      }
     },
     {
       "id": "q_d7949e519f8a81bc04c368a5",
       "subtype": "static_up_down",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 4 seconds in the supplied audio.\n\nThe recording contains a single clearly audible sound source. The sound source remains stationary, and your position and facing direction remain fixed throughout the recording.",
+      "setup": "The recording contains a single clearly audible sound source. The sound source remains stationary, and your position and facing direction remain fixed throughout the recording.",
       "question": "Is the sound source above ear level, below ear level, or at about ear level?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -553,7 +593,7 @@ window.LISTENING_STUDY = {
           "text": "Above ear level"
         }
       ],
-      "promptSha256": "dbf3f9a6de80891987d327bf0dfaf3d7535439a94e7e3c43087c926f8c3c86eb",
+      "promptSha256": "7aba7961eac0cd1f81415e08e0b62397c440b28e635b405546dadc6efc14b284",
       "directForA": false,
       "clips": [
         {
@@ -566,13 +606,16 @@ window.LISTENING_STUDY = {
           "sha256": "9ac39fb4a1a65702a29907dcd8c0597940cc3a0163d0373723f076259b2856af",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "dbf3f9a6de80891987d327bf0dfaf3d7535439a94e7e3c43087c926f8c3c86eb"
+      }
     },
     {
       "id": "q_0d65ce8d33ab87f8f5d8707d",
       "subtype": "count_direction_reversals",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 8 seconds in the supplied audio.\n\nThis is one continuous recording.",
+      "setup": "",
       "question": "The source stayed in one place. Initially, it was directly in front of you at ear level. You moved along a straight line on your left–right axis, without pausing or changing the direction you were facing. How many times did you reverse the direction of your movement?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -589,7 +632,7 @@ window.LISTENING_STUDY = {
           "text": "Zero times"
         }
       ],
-      "promptSha256": "69061103e5f5dd34a61dbdb4b66cca2d20d99c35c38edd0899179ac7d335f6e9",
+      "promptSha256": "fa80e428eb6d0b82c261047ae74ee7744ca322b2a51218e29cfbbc82da9ceeaf",
       "directForA": true,
       "clips": [
         {
@@ -602,17 +645,20 @@ window.LISTENING_STUDY = {
           "sha256": "8804607d98aaebfd90fee0283f21c975904becd6af6968d7a26103e1dd3fa590",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "69061103e5f5dd34a61dbdb4b66cca2d20d99c35c38edd0899179ac7d335f6e9"
+      }
     },
     {
       "id": "q_91e18628541d06e57478918c",
       "subtype": "compensate_head_turn",
       "format": "judgment",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "You turned your head 90 degrees to your left without changing position. Recording 1 is before the turn; Recording 2 is after. The source may have stayed still or moved between Recording 1 and Recording 2. Can your head turn alone explain the sound directions in Recording 1 and Recording 2?",
       "instruction": "Answer only Yes or No.",
       "options": [],
-      "promptSha256": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8",
+      "promptSha256": "8ba8becbf7a8fcd216a828754116ac64c7babbf5580024c22804b3297910da25",
       "directForA": false,
       "clips": [
         {
@@ -637,13 +683,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8"
+      }
     },
     {
       "id": "q_9d1c152138bcc6ecde1c869b",
       "subtype": "static_left_right",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 4 seconds in the supplied audio.\n\nThe sound source remains stationary throughout the recording.",
+      "setup": "The sound source remains stationary throughout the recording.",
       "question": "Is the sound source on your left or on your right?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -656,7 +705,7 @@ window.LISTENING_STUDY = {
           "text": "Left"
         }
       ],
-      "promptSha256": "eadefbd41bf7059bd9e6c310ea4367caad27ae44f6c0f7a366404021be6988f0",
+      "promptSha256": "433ad278e99589a7177f51fad187cc997753c0d210c2391dff19f84c4c1936f1",
       "directForA": false,
       "clips": [
         {
@@ -669,7 +718,10 @@ window.LISTENING_STUDY = {
           "sha256": "8332b577a0fe8e07e4cc1c243f02e1f92b66dd3209a1e359c59f530e623a9799",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "eadefbd41bf7059bd9e6c310ea4367caad27ae44f6c0f7a366404021be6988f0"
+      }
     },
     {
       "id": "q_810d2c1841d14590475807c4",
@@ -688,7 +740,7 @@ window.LISTENING_STUDY = {
           "text": "Candidate 2"
         }
       ],
-      "promptSha256": "69185fabc0f060bddb33fd0d39523e3e6da6caeaf60dfa4af706f9138bce0731",
+      "promptSha256": "ec3f99640891d65150cd61bcca0c304f3085843a15d3ee3fcb7db9198e975969",
       "directForA": true,
       "clips": [
         {
@@ -718,13 +770,16 @@ window.LISTENING_STUDY = {
           "start_s": 7,
           "end_s": 10
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "69185fabc0f060bddb33fd0d39523e3e6da6caeaf60dfa4af706f9138bce0731"
+      }
     },
     {
       "id": "q_35fb96a47c336d0370806a24",
       "subtype": "match_timed_movement_audio",
       "format": "single_choice",
-      "setup": "Each recording has its own timeline, starting at 0 seconds.\n\nEach candidate is one continuous recording. Initially, the source is 0.55 m directly in front of you at ear level. You kept facing the same direction and stayed at the same height. From 0 to 2.5 seconds, you moved 0.55 m to the left. From 2.5 to 5 seconds, you moved 0.55 m to the right.",
+      "setup": "Initially, the source is 0.55 m directly in front of you at ear level. You kept facing the same direction and stayed at the same height. From 0 to 2.5 seconds, you moved 0.55 m to the left. From 2.5 to 5 seconds, you moved 0.55 m to the right.",
       "question": "The source stayed fixed. Which recording matches the two movements shown on the timeline?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -737,7 +792,7 @@ window.LISTENING_STUDY = {
           "text": "Candidate 1"
         }
       ],
-      "promptSha256": "3544f0eee7a39a18aa2b8461217e22d1224bd156bdb74a1013aab690bf583b71",
+      "promptSha256": "00aa89d81f4ed894a3193e6a39bdf7a735af0bd5980fefd776675b3776723b86",
       "directForA": false,
       "clips": [
         {
@@ -762,13 +817,16 @@ window.LISTENING_STUDY = {
           "start_s": 5.0,
           "end_s": 10.0
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "3544f0eee7a39a18aa2b8461217e22d1224bd156bdb74a1013aab690bf583b71"
+      }
     },
     {
       "id": "q_5d3c79f788dc404c5734b9f6",
       "subtype": "source_range_change",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 4 seconds in the supplied audio.\n\nThis is one continuous recording. Loudness depends only on the distance between you and the sound source.",
+      "setup": "Loudness depends only on the distance between you and the sound source.",
       "question": "Your position and facing direction stay fixed. Compared with the beginning, is the source closer, farther away, or at approximately the same distance at the end?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -785,7 +843,7 @@ window.LISTENING_STUDY = {
           "text": "Approximately the same distance"
         }
       ],
-      "promptSha256": "a86785af035cbe26a41f1a95c7c1ee65f1ec06f5e8d31a7fc225c9f2a442370d",
+      "promptSha256": "dc1a4da6abbc4af7c4625fdc1258d4f3e815e8397c27d029900de43115202b08",
       "directForA": false,
       "clips": [
         {
@@ -798,17 +856,20 @@ window.LISTENING_STUDY = {
           "sha256": "9906ee6a29959a0cc47cbfdbfa725169ca62cffd47673dd72174a6b6b8f7b786",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a86785af035cbe26a41f1a95c7c1ee65f1ec06f5e8d31a7fc225c9f2a442370d"
+      }
     },
     {
       "id": "q_ecdf70e57c5008bf83ecc6cf",
       "subtype": "translation_compatibility",
       "format": "judgment",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "You moved 1.27 m to your right in a straight line while keeping the same facing and ear height. Recording 1 is before the move. Recording 2 is after. The source may have stayed still or moved between recordings. If the source stayed still, it would sound noticeably farther away in Recording 2. Does the distance change you hear match that prediction?",
       "instruction": "Answer only Yes or No.",
       "options": [],
-      "promptSha256": "72111410955de89fd0e18f2de66bcee7acea75d6c7c3fe96cfd2a3356f70051d",
+      "promptSha256": "1c0d9e722bea437ccde3d156d79df1f9e66f5d71d4d27b7a55492df0294530fe",
       "directForA": false,
       "clips": [
         {
@@ -833,13 +894,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "72111410955de89fd0e18f2de66bcee7acea75d6c7c3fe96cfd2a3356f70051d"
+      }
     },
     {
       "id": "q_fadc8f3381855a24688d483c",
       "subtype": "static_up_down",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 4 seconds in the supplied audio.\n\nThe recording contains a single clearly audible sound source. The sound source remains stationary, and your position and facing direction remain fixed throughout the recording.",
+      "setup": "The recording contains a single clearly audible sound source. The sound source remains stationary, and your position and facing direction remain fixed throughout the recording.",
       "question": "Is the sound source above ear level, below ear level, or at about ear level?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -856,7 +920,7 @@ window.LISTENING_STUDY = {
           "text": "At about ear level"
         }
       ],
-      "promptSha256": "869286223e5cd2b1e8c9d5e2afd720fec55cb99c404730a99bb3e0b619d82b2b",
+      "promptSha256": "f9ecae6800e9221f439f0a71cfe27b9e55bb1baf1f447e876b2f93d39a70d643",
       "directForA": true,
       "clips": [
         {
@@ -869,14 +933,17 @@ window.LISTENING_STUDY = {
           "sha256": "9acde3b771d0a7df5bfd75791d52fad1ff627f7b663e535d093b95f8c5a45075",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "869286223e5cd2b1e8c9d5e2afd720fec55cb99c404730a99bb3e0b619d82b2b"
+      }
     },
     {
       "id": "q_762723799eb10b91cc879099",
       "subtype": "joint_direction_change_causes_multi_select",
       "format": "multiple_select",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 6 seconds in the supplied audio.\n\nThis is one continuous recording. In every option, you keep facing the same direction. Initially, the source is 1.15 m directly in front of you at ear level. The same sound is played at a fixed gain in every option. The moving person or source travels the distance given in that option in a straight line throughout the recording, without reversing.",
-      "question": "Listen to the recording. Each option describes a separate possible scene. Which scenes could produce the same change in the source's distance from you as this recording? Select all that apply. Judge each option on its own; do not combine the selected scenes.",
+      "setup": "In every option, you keep facing the same direction. Initially, the source is 1.15 m directly in front of you at ear level. The same sound is played at a fixed gain in every option. The moving person or source travels the distance given in that option in a straight line throughout the recording, without reversing.",
+      "question": "Listen to the recording. Each option describes a separate possible scene. Which scenes could produce the same change in the source's distance from you as this recording?",
       "instruction": "Return the letters of all correct options.",
       "options": [
         {
@@ -896,7 +963,7 @@ window.LISTENING_STUDY = {
           "text": "The source stays fixed while you move straight forward without turning. The movement covers 0.14 m."
         }
       ],
-      "promptSha256": "30d26dae6e2199788eebdf5e9bd964f0b42035768e7f2e48669a984ed04f1b66",
+      "promptSha256": "386fcd49e4c6ec0b738d5e14de0d32623db0430d9be9c83598db642ea130ec93",
       "directForA": true,
       "clips": [
         {
@@ -909,13 +976,16 @@ window.LISTENING_STUDY = {
           "sha256": "302a35eef899ade04d40a24ace18333077443e7448339e3af2212209444e8360",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "30d26dae6e2199788eebdf5e9bd964f0b42035768e7f2e48669a984ed04f1b66"
+      }
     },
     {
       "id": "q_e226190af3dfd8a2d6a695f4",
       "subtype": "infer_movement_timing",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 10 seconds in the supplied audio.\nTimes start at 0 seconds in this recording.\n\nThis is one continuous recording. Initially, the source is 0.55 m directly in front of you at ear level.",
+      "setup": "Initially, the source is 0.55 m directly in front of you at ear level.",
       "question": "The source stayed in one place. You stayed in the same position and made two horizontal head turns, each to the left or right. You moved continuously throughout the recording, with no pauses. Which timeline matches the two movements?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -928,7 +998,7 @@ window.LISTENING_STUDY = {
           "text": "You turned your head left from 0 to 6.5 s, then you turned your head right from 6.5 to 10 s."
         }
       ],
-      "promptSha256": "661ffaa2f53f42edcb659380c34474bb253e9645d8bba48ba833a1b2307b84e9",
+      "promptSha256": "815b1722eca704360cd56145425c8d60732259a44344b1e216479fc0920bd549",
       "directForA": true,
       "clips": [
         {
@@ -941,13 +1011,16 @@ window.LISTENING_STUDY = {
           "sha256": "9a8f8e3786fe5a7e8fdeb3cd8d8f09e3640dd8eb4c024a770f3dce674cd34982",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "661ffaa2f53f42edcb659380c34474bb253e9645d8bba48ba833a1b2307b84e9"
+      }
     },
     {
       "id": "q_47efe823b5ff0ae17aadf725",
       "subtype": "source_range_change",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 4 seconds in the supplied audio.\n\nThis is one continuous recording. Loudness depends only on the distance between you and the sound source.",
+      "setup": "Loudness depends only on the distance between you and the sound source.",
       "question": "Your position and facing direction stay fixed. Compared with the beginning, is the source closer, farther away, or at approximately the same distance at the end?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -964,7 +1037,7 @@ window.LISTENING_STUDY = {
           "text": "Closer"
         }
       ],
-      "promptSha256": "a39f51fc824ebc4f589de5b639b543dc1057bca7f63356926b8ce4b9cf130dc7",
+      "promptSha256": "c1f7eafab9b3365c1c590f40eabd006a5069afd60ab965e55a2aa563e456fece",
       "directForA": false,
       "clips": [
         {
@@ -977,13 +1050,16 @@ window.LISTENING_STUDY = {
           "sha256": "78c27191c23f30a9019da3a83918360fec76c92f951f31091a26db5e7b3f1b00",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a39f51fc824ebc4f589de5b639b543dc1057bca7f63356926b8ce4b9cf130dc7"
+      }
     },
     {
       "id": "q_7c79bb3ce6d34e17f7e207e7",
       "subtype": "source_range_change",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 4 seconds in the supplied audio.\n\nThis is one continuous recording. Loudness depends only on the distance between you and the sound source.",
+      "setup": "Loudness depends only on the distance between you and the sound source.",
       "question": "Your position and facing direction stay fixed. Compared with the beginning, is the source closer, farther away, or at approximately the same distance at the end?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1000,7 +1076,7 @@ window.LISTENING_STUDY = {
           "text": "Approximately the same distance"
         }
       ],
-      "promptSha256": "a86785af035cbe26a41f1a95c7c1ee65f1ec06f5e8d31a7fc225c9f2a442370d",
+      "promptSha256": "dc1a4da6abbc4af7c4625fdc1258d4f3e815e8397c27d029900de43115202b08",
       "directForA": true,
       "clips": [
         {
@@ -1013,17 +1089,20 @@ window.LISTENING_STUDY = {
           "sha256": "3bcdb6130d313cdb6ba2c34a46e70e7efc03b76c48894336bef79b61ef143fa7",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a86785af035cbe26a41f1a95c7c1ee65f1ec06f5e8d31a7fc225c9f2a442370d"
+      }
     },
     {
       "id": "q_284faf7a0dc9447c137c1938",
       "subtype": "compensate_head_turn",
       "format": "judgment",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "You turned your head 90 degrees to your left without changing position. Recording 1 is before the turn; Recording 2 is after. The source may have stayed still or moved between Recording 1 and Recording 2. Can your head turn alone explain the sound directions in Recording 1 and Recording 2?",
       "instruction": "Answer only Yes or No.",
       "options": [],
-      "promptSha256": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8",
+      "promptSha256": "8ba8becbf7a8fcd216a828754116ac64c7babbf5580024c22804b3297910da25",
       "directForA": true,
       "clips": [
         {
@@ -1048,17 +1127,20 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8"
+      }
     },
     {
       "id": "q_f7a58bb92a0a79e9713827e4",
       "subtype": "translation_compatibility",
       "format": "open",
-      "setup": "The supplied audio contains two separate static observations. Loudness depends only on the distance between you and the sound source.",
+      "setup": "Loudness depends only on the distance between you and the sound source.",
       "question": "You moved 0.99 m to your left in a straight line without turning or changing height. Recording 1 is before the move; Recording 2 is after. In Recording 1, the source is 1.54 m from you at ear level. The source may have stayed still or moved between Recording 1 and Recording 2. Answer all questions in order.\n1. Where do you hear the sound in each recording, and how does the distance between you and the source compare?\n2. If the source stayed still, where would you hear it in Recording 2, and would it be closer, farther away, or at the same distance?\n3. Does that prediction match what you actually hear in Recording 2?\n4. State whether your move alone is enough, or whether source movement is also needed.",
-      "instruction": "Answer all numbered questions in their presented order using short English sentences. No fixed sentence count is required.",
+      "instruction": "Answer all numbered questions in their presented order using short English sentences.",
       "options": [],
-      "promptSha256": "663e058bd703fe633be1f4bbe6e60b859093b1bd34cf309bbd8ab07ac342e128",
+      "promptSha256": "560633e84c8662c505429652972d09be32de255f62d5d2633c8eb608f45058ed",
       "directForA": false,
       "clips": [
         {
@@ -1083,13 +1165,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "663e058bd703fe633be1f4bbe6e60b859093b1bd34cf309bbd8ab07ac342e128"
+      }
     },
     {
       "id": "q_992e2d02ecdce6cbe973788a",
       "subtype": "match_joint_motion_audio",
       "format": "single_choice",
-      "setup": "Each candidate is one continuous recording.",
+      "setup": "",
       "question": "Initially, the source is 0.55 m directly in front of you at ear level. You stay in the same position and turn your head 90 degrees to your left. At the same time, the source moves 45 degrees around you in the same direction as your turn, staying at the same height and distance from you. Both movements happen at steady speeds throughout each candidate recording. Which candidate recording, Candidate 1 or Candidate 2, matches what you would hear during these movements?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1102,7 +1187,7 @@ window.LISTENING_STUDY = {
           "text": "Candidate 2"
         }
       ],
-      "promptSha256": "3031eaa25946a66433c95cc91193a74c5af91969d373a525e1fed0ba425424ef",
+      "promptSha256": "a10fe56a0bd84ace21a90fbc6805d6df440e0d1a333e0c93297ce5b95983214f",
       "directForA": true,
       "clips": [
         {
@@ -1127,17 +1212,20 @@ window.LISTENING_STUDY = {
           "start_s": 5.0,
           "end_s": 10.0
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "3031eaa25946a66433c95cc91193a74c5af91969d373a525e1fed0ba425424ef"
+      }
     },
     {
       "id": "q_ccf2d490a32c27f9d95524d2",
       "subtype": "compensate_head_turn",
       "format": "judgment",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "You turned your head 90 degrees to your right without changing position. Recording 1 is before the turn; Recording 2 is after. The source may have stayed still or moved between Recording 1 and Recording 2. Can your head turn alone explain the sound directions in Recording 1 and Recording 2?",
       "instruction": "Answer only Yes or No.",
       "options": [],
-      "promptSha256": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309",
+      "promptSha256": "e66615fb4355e2cbeef1837fc2da3421c5611225dc1d0fda39d11e663e7984de",
       "directForA": true,
       "clips": [
         {
@@ -1162,13 +1250,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309"
+      }
     },
     {
       "id": "q_aab2e5b1ed5d3067846c74c2",
       "subtype": "static_relative_distance",
       "format": "single_choice",
-      "setup": "The supplied audio contains two separate static observations. Your position and facing direction are the same in both recordings. The same source stays still during each recording and is heard from the same direction. Loudness depends only on the distance between you and the sound source.",
+      "setup": "Your position and facing direction are the same in both recordings. The same source stays still during each recording and is heard from the same direction. Loudness depends only on the distance between you and the sound source.",
       "question": "Does the source sound closer in Recording 1, closer in Recording 2, or at about the same distance?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1185,7 +1276,7 @@ window.LISTENING_STUDY = {
           "text": "About the same distance"
         }
       ],
-      "promptSha256": "1464b841dc5e811ca06d289bfcecbbc2969b91498013832c30900e84d7a46615",
+      "promptSha256": "60a7b43f7c8441350bf393236f91bf7b9f638dd7f5465ecd1cfdf7a59f4ab667",
       "directForA": true,
       "clips": [
         {
@@ -1210,13 +1301,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "1464b841dc5e811ca06d289bfcecbbc2969b91498013832c30900e84d7a46615"
+      }
     },
     {
       "id": "q_07f9d1cab20b77525a1dcada",
       "subtype": "count_direction_reversals",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 8 seconds in the supplied audio.\n\nThis is one continuous recording.",
+      "setup": "",
       "question": "The source stayed in one place. Initially, it was directly in front of you at ear level. You turned your head horizontally without pausing or changing position. How many times did you reverse the direction of your turn?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1233,7 +1327,7 @@ window.LISTENING_STUDY = {
           "text": "Zero times"
         }
       ],
-      "promptSha256": "b72bce780d7ff02bb550067570fb05613b864321d47ce53d73dd0509627bd212",
+      "promptSha256": "f8083dedf6293ff0f6f4976ee149b54978e8bb63dca5ef61edc3cef685f2d0bd",
       "directForA": false,
       "clips": [
         {
@@ -1246,13 +1340,16 @@ window.LISTENING_STUDY = {
           "sha256": "21fe0d4f486cf6aca145b575848d9e036911338ffdc38fff2df3f10fd870b78d",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "b72bce780d7ff02bb550067570fb05613b864321d47ce53d73dd0509627bd212"
+      }
     },
     {
       "id": "q_fb8c7d8cb9cebf1c9a407101",
       "subtype": "infer_movement_order",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 10 seconds in the supplied audio.\n\nThis is one continuous recording. Initially, the source is 0.52 m directly in front of you at ear level.",
+      "setup": "Initially, the source is 0.52 m directly in front of you at ear level.",
       "question": "The source stayed in one place. You kept facing the same direction and stayed at the same height. You made two straight moves on the horizontal plane. Each move was forward, backward, left, or right. Which order of the two movements matches the recording?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1265,7 +1362,7 @@ window.LISTENING_STUDY = {
           "text": "You moved left, then you moved right."
         }
       ],
-      "promptSha256": "12ed7dd5ea6ac1345b542cbd788516aae850e74fc6e982dd05a462d2c3885f34",
+      "promptSha256": "7719d2878570b1704ec43abb004319dcbe76f638b23a7ebace19ce00f2724875",
       "directForA": false,
       "clips": [
         {
@@ -1278,17 +1375,20 @@ window.LISTENING_STUDY = {
           "sha256": "bfd480f18e1947e336da0aca89f3031154f10dfb031286e7a0098076d6bbbefa",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "12ed7dd5ea6ac1345b542cbd788516aae850e74fc6e982dd05a462d2c3885f34"
+      }
     },
     {
       "id": "q_c3615f1aa905ed41746a975a",
       "subtype": "compensate_head_turn",
       "format": "judgment",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "You turned your head 90 degrees to your right without changing position. Recording 1 is before the turn; Recording 2 is after. The source may have stayed still or moved between Recording 1 and Recording 2. Can your head turn alone explain the sound directions in Recording 1 and Recording 2?",
       "instruction": "Answer only Yes or No.",
       "options": [],
-      "promptSha256": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309",
+      "promptSha256": "e66615fb4355e2cbeef1837fc2da3421c5611225dc1d0fda39d11e663e7984de",
       "directForA": true,
       "clips": [
         {
@@ -1313,17 +1413,20 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309"
+      }
     },
     {
       "id": "q_dbe5c324e931ad2e5c254520",
       "subtype": "compensate_head_turn",
       "format": "judgment",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "You turned your head 90 degrees to your left without changing position. Recording 1 is before the turn; Recording 2 is after. The source may have stayed still or moved between Recording 1 and Recording 2. Can your head turn alone explain the sound directions in Recording 1 and Recording 2?",
       "instruction": "Answer only Yes or No.",
       "options": [],
-      "promptSha256": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8",
+      "promptSha256": "8ba8becbf7a8fcd216a828754116ac64c7babbf5580024c22804b3297910da25",
       "directForA": false,
       "clips": [
         {
@@ -1348,13 +1451,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8"
+      }
     },
     {
       "id": "q_f5f032df929479fa4baaf52f",
       "subtype": "match_joint_motion_audio",
       "format": "single_choice",
-      "setup": "Each candidate is one continuous recording. Loudness depends only on the distance between you and the sound source. Source emission level is constant and all clips use one shared gain.",
+      "setup": "Loudness depends only on the distance between you and the sound source. Source emission level is constant and all clips use one shared gain.",
       "question": "Initially, the source is 0.55 m directly in front of you at ear level. You move 0.8 m to your right without turning or changing height. At the same time, the source moves 4 m in the same direction as your move, staying at ear level. Both movements happen at steady speeds throughout each candidate recording. Which candidate recording, Candidate 1 or Candidate 2, matches what you would hear during these movements?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1367,7 +1473,7 @@ window.LISTENING_STUDY = {
           "text": "Candidate 1"
         }
       ],
-      "promptSha256": "849c58591a2005518d1a4d502281f3e445545f58e9bfbc8f932fcf4028a187e8",
+      "promptSha256": "425d7ccaf14b99f2b705b9eb441edb9322ad1fc3dfd5e719a57945ceb916e91c",
       "directForA": false,
       "clips": [
         {
@@ -1392,13 +1498,16 @@ window.LISTENING_STUDY = {
           "start_s": 5.0,
           "end_s": 10.0
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "849c58591a2005518d1a4d502281f3e445545f58e9bfbc8f932fcf4028a187e8"
+      }
     },
     {
       "id": "q_47a14f4ec79746ba71be403d",
       "subtype": "static_relative_distance",
       "format": "single_choice",
-      "setup": "The supplied audio contains two separate static observations. Your position and facing direction are the same in both recordings. The same source stays still during each recording and is heard from the same direction. Loudness depends only on the distance between you and the sound source.",
+      "setup": "Your position and facing direction are the same in both recordings. The same source stays still during each recording and is heard from the same direction. Loudness depends only on the distance between you and the sound source.",
       "question": "Does the source sound closer in Recording 1, closer in Recording 2, or at about the same distance?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1415,7 +1524,7 @@ window.LISTENING_STUDY = {
           "text": "Closer in Recording 1"
         }
       ],
-      "promptSha256": "e6458a0aff724c3e1a5acae0dcdb2f41dc9067def1ba7e4ac0b30f892c28bec1",
+      "promptSha256": "6c38854b36642c42d9946d9ddfc35b567b221b5f84968018e54595cc4cd8da41",
       "directForA": false,
       "clips": [
         {
@@ -1440,13 +1549,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "e6458a0aff724c3e1a5acae0dcdb2f41dc9067def1ba7e4ac0b30f892c28bec1"
+      }
     },
     {
       "id": "q_88a9ac4a55f4714eac8e8cea",
       "subtype": "infer_translation",
       "format": "single_choice",
-      "setup": "The supplied audio contains two separate static observations.",
+      "setup": "",
       "question": "The source stayed fixed. You moved in a straight line at the same height without turning. You did not move diagonally. Recording 1 is before the move; Recording 2 is after. In which direction did you move?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1467,7 +1579,7 @@ window.LISTENING_STUDY = {
           "text": "Straight to your left"
         }
       ],
-      "promptSha256": "b9d41ba20f95586efdf609dc0cfa74a31070938072e2d7c0abd28cfa19b02148",
+      "promptSha256": "4416e1a8f5b3a1bbe78575d28a118269219f9edee89f587a6616acbb5a26eac3",
       "directForA": true,
       "clips": [
         {
@@ -1492,13 +1604,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "b9d41ba20f95586efdf609dc0cfa74a31070938072e2d7c0abd28cfa19b02148"
+      }
     },
     {
       "id": "q_d9cb19d1a861b585c25680e0",
       "subtype": "static_relative_elevation",
       "format": "single_choice",
-      "setup": "The supplied audio contains two separate static observations. Each recording contains a single clearly audible sound source. The sound source remains stationary throughout each recording. You keep the same position and facing direction throughout both recordings. Both recordings use the same sound. Each recording is a separate static observation. The source is the same distance from you in both recordings.",
+      "setup": "Each recording contains a single clearly audible sound source. The sound source remains stationary throughout each recording. You keep the same position and facing direction throughout both recordings. Both recordings use the same sound. The source is the same distance from you in both recordings.",
       "question": "Compare the sound direction in Recording 1 and Recording 2. Does the sound come from higher up in Recording 1, higher up in Recording 2, or about the same height?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1515,7 +1630,7 @@ window.LISTENING_STUDY = {
           "text": "Higher in Recording 2"
         }
       ],
-      "promptSha256": "8b5b7252211b7251335af417b96682ac1947f4c279d33b3ae63cbc25862ae8ae",
+      "promptSha256": "05e153a68390de4d22e70c198862fb730213deb1ba3ff148ae287abac072e70f",
       "directForA": true,
       "clips": [
         {
@@ -1540,13 +1655,16 @@ window.LISTENING_STUDY = {
           "start_s": 4,
           "end_s": 8
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "8b5b7252211b7251335af417b96682ac1947f4c279d33b3ae63cbc25862ae8ae"
+      }
     },
     {
       "id": "q_31035d2a049c76f6e333b1c1",
       "subtype": "source_direction_change",
       "format": "single_choice",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 8 seconds in the supplied audio.\n\nThis is one continuous recording. Consider the direction above or below you.",
+      "setup": "Consider the direction above or below you.",
       "question": "Your position and facing direction stay fixed. How does the sound source's direction change during the recording?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1563,7 +1681,7 @@ window.LISTENING_STUDY = {
           "text": "remains unchanged"
         }
       ],
-      "promptSha256": "97430d559f3d7e2319141b1c750b961a3e16dc9efadf3aa3a56c77cf8e1c65a2",
+      "promptSha256": "c1a7339f78881b53814b09fb75ed58422affa963e0bac211a4d69adeb2143f05",
       "directForA": true,
       "clips": [
         {
@@ -1576,17 +1694,20 @@ window.LISTENING_STUDY = {
           "sha256": "757449c9ceecd843344cfdcdd9eda0495809a37256318077d7b0a798516b0bfc",
           "view": "reverberant_binaural"
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "97430d559f3d7e2319141b1c750b961a3e16dc9efadf3aa3a56c77cf8e1c65a2"
+      }
     },
     {
       "id": "q_6b6b6bf398aa04a453673f96",
       "subtype": "describe_spatial_changes_over_time",
       "format": "open",
-      "setup": "The supplied audio contains the following recording:\nRecording 1: 0 to 10 seconds in the supplied audio.\nTimes start at 0 seconds in this recording. This is one continuous recording.\n\nThe source stayed fixed. Initially, the source is 0.55 m directly in front of you at ear level. You made two horizontal head turns without changing position. Stage 1: 0 to 6 s. Stage 2: 6 to 10 s.",
+      "setup": "The source stayed fixed. Initially, the source is 0.55 m directly in front of you at ear level. You made two horizontal head turns without changing position. Stage 1: 0 to 6 s. Stage 2: 6 to 10 s.",
       "question": "What changes in sound direction did you hear in Stage 1 and Stage 2?",
       "instruction": "Answer both stages in order.",
       "options": [],
-      "promptSha256": "88f89332c25bb37d045304e29984ce0a992b3fcd6709e2e581f027816580026b",
+      "promptSha256": "614c51e6fdb16e8ed4a600683d135b66a18ca865591844c4344427833bb9e9c8",
       "directForA": true,
       "clips": [
         {
@@ -1602,14 +1723,15 @@ window.LISTENING_STUDY = {
       ],
       "priorPromptHashes": {
         "ca42f8b2b406302222064e2e204499295d11de08b6e92f51cbae0538845b55cc": "9bead4cbd28c1421712928bf14a9dcfbdaf37cf8b443af72c0d09d3f1eae83e4",
-        "2a55c493f6eed13b64792275d60d8c23f43abd7221d14bf291924790ce952c3c": "46a1238fbaa4c3f028903269709ffd5c28c727bcc44abc086dc31739e95ca047"
+        "2a55c493f6eed13b64792275d60d8c23f43abd7221d14bf291924790ce952c3c": "46a1238fbaa4c3f028903269709ffd5c28c727bcc44abc086dc31739e95ca047",
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "88f89332c25bb37d045304e29984ce0a992b3fcd6709e2e581f027816580026b"
       }
     },
     {
       "id": "q_fc78fbcc7c199dd65937e3ad",
       "subtype": "match_joint_motion_audio",
       "format": "single_choice",
-      "setup": "Each candidate is one continuous recording. Loudness depends only on the distance between you and the sound source. Source emission level is constant and all clips use one shared gain.",
+      "setup": "Loudness depends only on the distance between you and the sound source. Source emission level is constant and all clips use one shared gain.",
       "question": "Initially, the source is 0.55 m directly in front of you at ear level. You move 0.8 m to your left without turning or changing height. At the same time, the source moves 0.4 m in the same direction as your move, staying at ear level. Both movements happen at steady speeds throughout each candidate recording. Which candidate recording, Candidate 1 or Candidate 2, matches what you would hear during these movements?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
@@ -1622,7 +1744,7 @@ window.LISTENING_STUDY = {
           "text": "Candidate 2"
         }
       ],
-      "promptSha256": "cbf97e38b67e2d97d2f64402ba7897f1468eb5295a5d54d8d26f0e4506e6540a",
+      "promptSha256": "50f6ac976591981c547213936c9df53d2982a6e8f021a5c7663cfdfe29e73cb8",
       "directForA": true,
       "clips": [
         {
@@ -1647,7 +1769,10 @@ window.LISTENING_STUDY = {
           "start_s": 5.0,
           "end_s": 10.0
         }
-      ]
+      ],
+      "priorPromptHashes": {
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "cbf97e38b67e2d97d2f64402ba7897f1468eb5295a5d54d8d26f0e4506e6540a"
+      }
     }
   ]
 };

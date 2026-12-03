@@ -91,7 +91,7 @@
   }
   function paragraphs(container, text) {
     container.replaceChildren();
-    for (const block of text.trim().split(/\n\s*\n/)) {
+    for (const block of text.trim().split(/\n\s*\n/).filter(Boolean)) {
       const p = document.createElement("p"); p.textContent = block; container.append(p);
     }
   }
