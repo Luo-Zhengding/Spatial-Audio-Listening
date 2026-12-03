@@ -1,10 +1,11 @@
 window.LISTENING_STUDY = {
   "study": "aws-listening-balanced84-20261122",
-  "release": "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee",
+  "release": "245bd2676692f7fddf1b32df825460add2822ff3c5b4fd683c0a5cb5ee193cbe",
   "priorReleases": [
     "ca42f8b2b406302222064e2e204499295d11de08b6e92f51cbae0538845b55cc",
     "2a55c493f6eed13b64792275d60d8c23f43abd7221d14bf291924790ce952c3c",
-    "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e"
+    "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e",
+    "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee"
   ],
   "questions": [
     {
@@ -47,7 +48,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a8aecb7fda3592d5b06d23dfa927c35be649433df2e7e6c65b0bec03922ef450"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a8aecb7fda3592d5b06d23dfa927c35be649433df2e7e6c65b0bec03922ef450",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "93cf9baebf97df9af94f6ce890fd5eb10e02a29a1a12e34c051022d0647cbbc6"
       }
     },
     {
@@ -94,7 +96,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "fbe0ed3bc5c17a1964a5ed5c6dcf8266f40a68b84f31e1eacab15e740d1babac"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "fbe0ed3bc5c17a1964a5ed5c6dcf8266f40a68b84f31e1eacab15e740d1babac",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "bcea958ebbab7280d0eb1535e9014d69fbc735a419b7ab81b2038c07b6e6e375"
       }
     },
     {
@@ -149,7 +152,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "245a7fc28bc73fdbcd2bad020e72a91af146312ea9692214fbb84d061e3d0063"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "245a7fc28bc73fdbcd2bad020e72a91af146312ea9692214fbb84d061e3d0063",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "a956f37843d598ef5548d7017b240ad7e9e1b8ceb5aedbd0abc9f0a09cd1a41c"
       }
     },
     {
@@ -187,7 +191,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "e66615fb4355e2cbeef1837fc2da3421c5611225dc1d0fda39d11e663e7984de"
       }
     },
     {
@@ -238,7 +243,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "0c7cd94fd5344f5cc89754743cb1538660d1f42a9642e3dab43413905cff9519"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "0c7cd94fd5344f5cc89754743cb1538660d1f42a9642e3dab43413905cff9519",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "e71dbd64fdd86347d7a54d2cc753dfc7541b34334d70488754495f0f23db3118"
       }
     },
     {
@@ -277,7 +283,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "97430d559f3d7e2319141b1c750b961a3e16dc9efadf3aa3a56c77cf8e1c65a2"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "97430d559f3d7e2319141b1c750b961a3e16dc9efadf3aa3a56c77cf8e1c65a2",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "c1a7339f78881b53814b09fb75ed58422affa963e0bac211a4d69adeb2143f05"
       }
     },
     {
@@ -324,7 +331,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ea5fb75abd9076b3285b36931cfc8f1c5d55926744fae73127fdcb5c8e8806d6"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ea5fb75abd9076b3285b36931cfc8f1c5d55926744fae73127fdcb5c8e8806d6",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "25defd12e3216c88d165fac259c75e81558c7aeafca68e40f922654e522f3844"
       }
     },
     {
@@ -359,7 +367,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "eadefbd41bf7059bd9e6c310ea4367caad27ae44f6c0f7a366404021be6988f0"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "eadefbd41bf7059bd9e6c310ea4367caad27ae44f6c0f7a366404021be6988f0",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "433ad278e99589a7177f51fad187cc997753c0d210c2391dff19f84c4c1936f1"
       }
     },
     {
@@ -398,7 +407,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "9f82408bad974c9cafcdace8c2ff52fc782388edcd660c50bd08265c3e1fdf68"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "9f82408bad974c9cafcdace8c2ff52fc782388edcd660c50bd08265c3e1fdf68",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "789d7987d2f49e3bada26a54e66a034166c834921a20f9a01dda772ee3668445"
       }
     },
     {
@@ -449,7 +459,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "3be6a7fd849922b9b43f32d1534784d3a3fc7817425a33989d54be572c9977ad"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "3be6a7fd849922b9b43f32d1534784d3a3fc7817425a33989d54be572c9977ad",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "0099b6d6daf6ef55f4c5030158bd219d01713edd42bd802c3561526b6f001de8"
       }
     },
     {
@@ -492,7 +503,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a4db78120ccc46fe58523b8597bdd4e35b3d82adec41b002225675b55be542e3"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a4db78120ccc46fe58523b8597bdd4e35b3d82adec41b002225675b55be542e3",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "2d2af7a69a5f6c1dd2299c3f5ee5561c42e761224f6e0e1001f5119c7f0ab012"
       }
     },
     {
@@ -530,7 +542,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "8ba8becbf7a8fcd216a828754116ac64c7babbf5580024c22804b3297910da25"
       }
     },
     {
@@ -569,7 +582,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "9f82408bad974c9cafcdace8c2ff52fc782388edcd660c50bd08265c3e1fdf68"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "9f82408bad974c9cafcdace8c2ff52fc782388edcd660c50bd08265c3e1fdf68",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "789d7987d2f49e3bada26a54e66a034166c834921a20f9a01dda772ee3668445"
       }
     },
     {
@@ -608,7 +622,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "dbf3f9a6de80891987d327bf0dfaf3d7535439a94e7e3c43087c926f8c3c86eb"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "dbf3f9a6de80891987d327bf0dfaf3d7535439a94e7e3c43087c926f8c3c86eb",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "7aba7961eac0cd1f81415e08e0b62397c440b28e635b405546dadc6efc14b284"
       }
     },
     {
@@ -647,7 +662,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "69061103e5f5dd34a61dbdb4b66cca2d20d99c35c38edd0899179ac7d335f6e9"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "69061103e5f5dd34a61dbdb4b66cca2d20d99c35c38edd0899179ac7d335f6e9",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "fa80e428eb6d0b82c261047ae74ee7744ca322b2a51218e29cfbbc82da9ceeaf"
       }
     },
     {
@@ -685,7 +701,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "8ba8becbf7a8fcd216a828754116ac64c7babbf5580024c22804b3297910da25"
       }
     },
     {
@@ -720,7 +737,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "eadefbd41bf7059bd9e6c310ea4367caad27ae44f6c0f7a366404021be6988f0"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "eadefbd41bf7059bd9e6c310ea4367caad27ae44f6c0f7a366404021be6988f0",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "433ad278e99589a7177f51fad187cc997753c0d210c2391dff19f84c4c1936f1"
       }
     },
     {
@@ -772,7 +790,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "69185fabc0f060bddb33fd0d39523e3e6da6caeaf60dfa4af706f9138bce0731"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "69185fabc0f060bddb33fd0d39523e3e6da6caeaf60dfa4af706f9138bce0731",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "ec3f99640891d65150cd61bcca0c304f3085843a15d3ee3fcb7db9198e975969"
       }
     },
     {
@@ -819,7 +838,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "3544f0eee7a39a18aa2b8461217e22d1224bd156bdb74a1013aab690bf583b71"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "3544f0eee7a39a18aa2b8461217e22d1224bd156bdb74a1013aab690bf583b71",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "00aa89d81f4ed894a3193e6a39bdf7a735af0bd5980fefd776675b3776723b86"
       }
     },
     {
@@ -858,7 +878,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a86785af035cbe26a41f1a95c7c1ee65f1ec06f5e8d31a7fc225c9f2a442370d"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a86785af035cbe26a41f1a95c7c1ee65f1ec06f5e8d31a7fc225c9f2a442370d",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "dc1a4da6abbc4af7c4625fdc1258d4f3e815e8397c27d029900de43115202b08"
       }
     },
     {
@@ -896,7 +917,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "72111410955de89fd0e18f2de66bcee7acea75d6c7c3fe96cfd2a3356f70051d"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "72111410955de89fd0e18f2de66bcee7acea75d6c7c3fe96cfd2a3356f70051d",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "1c0d9e722bea437ccde3d156d79df1f9e66f5d71d4d27b7a55492df0294530fe"
       }
     },
     {
@@ -935,7 +957,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "869286223e5cd2b1e8c9d5e2afd720fec55cb99c404730a99bb3e0b619d82b2b"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "869286223e5cd2b1e8c9d5e2afd720fec55cb99c404730a99bb3e0b619d82b2b",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "f9ecae6800e9221f439f0a71cfe27b9e55bb1baf1f447e876b2f93d39a70d643"
       }
     },
     {
@@ -978,7 +1001,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "30d26dae6e2199788eebdf5e9bd964f0b42035768e7f2e48669a984ed04f1b66"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "30d26dae6e2199788eebdf5e9bd964f0b42035768e7f2e48669a984ed04f1b66",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "386fcd49e4c6ec0b738d5e14de0d32623db0430d9be9c83598db642ea130ec93"
       }
     },
     {
@@ -1013,7 +1037,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "661ffaa2f53f42edcb659380c34474bb253e9645d8bba48ba833a1b2307b84e9"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "661ffaa2f53f42edcb659380c34474bb253e9645d8bba48ba833a1b2307b84e9",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "815b1722eca704360cd56145425c8d60732259a44344b1e216479fc0920bd549"
       }
     },
     {
@@ -1052,7 +1077,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a39f51fc824ebc4f589de5b639b543dc1057bca7f63356926b8ce4b9cf130dc7"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a39f51fc824ebc4f589de5b639b543dc1057bca7f63356926b8ce4b9cf130dc7",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "c1f7eafab9b3365c1c590f40eabd006a5069afd60ab965e55a2aa563e456fece"
       }
     },
     {
@@ -1091,7 +1117,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a86785af035cbe26a41f1a95c7c1ee65f1ec06f5e8d31a7fc225c9f2a442370d"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "a86785af035cbe26a41f1a95c7c1ee65f1ec06f5e8d31a7fc225c9f2a442370d",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "dc1a4da6abbc4af7c4625fdc1258d4f3e815e8397c27d029900de43115202b08"
       }
     },
     {
@@ -1129,7 +1156,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "8ba8becbf7a8fcd216a828754116ac64c7babbf5580024c22804b3297910da25"
       }
     },
     {
@@ -1167,7 +1195,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "663e058bd703fe633be1f4bbe6e60b859093b1bd34cf309bbd8ab07ac342e128"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "663e058bd703fe633be1f4bbe6e60b859093b1bd34cf309bbd8ab07ac342e128",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "560633e84c8662c505429652972d09be32de255f62d5d2633c8eb608f45058ed"
       }
     },
     {
@@ -1214,7 +1243,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "3031eaa25946a66433c95cc91193a74c5af91969d373a525e1fed0ba425424ef"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "3031eaa25946a66433c95cc91193a74c5af91969d373a525e1fed0ba425424ef",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "a10fe56a0bd84ace21a90fbc6805d6df440e0d1a333e0c93297ce5b95983214f"
       }
     },
     {
@@ -1252,7 +1282,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "e66615fb4355e2cbeef1837fc2da3421c5611225dc1d0fda39d11e663e7984de"
       }
     },
     {
@@ -1303,7 +1334,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "1464b841dc5e811ca06d289bfcecbbc2969b91498013832c30900e84d7a46615"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "1464b841dc5e811ca06d289bfcecbbc2969b91498013832c30900e84d7a46615",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "60a7b43f7c8441350bf393236f91bf7b9f638dd7f5465ecd1cfdf7a59f4ab667"
       }
     },
     {
@@ -1342,7 +1374,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "b72bce780d7ff02bb550067570fb05613b864321d47ce53d73dd0509627bd212"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "b72bce780d7ff02bb550067570fb05613b864321d47ce53d73dd0509627bd212",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "f8083dedf6293ff0f6f4976ee149b54978e8bb63dca5ef61edc3cef685f2d0bd"
       }
     },
     {
@@ -1350,7 +1383,7 @@ window.LISTENING_STUDY = {
       "subtype": "infer_movement_order",
       "format": "single_choice",
       "setup": "Initially, the source is 0.52 m directly in front of you at ear level.",
-      "question": "The source stayed in one place. You kept facing the same direction and stayed at the same height. You made two straight moves on the horizontal plane. Each move was forward, backward, left, or right. Which order of the two movements matches the recording?",
+      "question": "The source stayed in one place. You kept facing the same direction and stayed at the same height. You made two straight moves on the horizontal plane. Which order of the two movements matches the recording?",
       "instruction": "Return only the letter of the correct option.",
       "options": [
         {
@@ -1362,7 +1395,7 @@ window.LISTENING_STUDY = {
           "text": "You moved left, then you moved right."
         }
       ],
-      "promptSha256": "7719d2878570b1704ec43abb004319dcbe76f638b23a7ebace19ce00f2724875",
+      "promptSha256": "a5791456a0fe363bd296a649013f70a2a54c2a2dd197dd99c24cc90bc9f0c24f",
       "directForA": false,
       "clips": [
         {
@@ -1377,7 +1410,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "12ed7dd5ea6ac1345b542cbd788516aae850e74fc6e982dd05a462d2c3885f34"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "12ed7dd5ea6ac1345b542cbd788516aae850e74fc6e982dd05a462d2c3885f34",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "7719d2878570b1704ec43abb004319dcbe76f638b23a7ebace19ce00f2724875"
       }
     },
     {
@@ -1415,7 +1449,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "7273040a9796d3844d402c112481603116f68cca6eb96ce228d44e04ef615309",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "e66615fb4355e2cbeef1837fc2da3421c5611225dc1d0fda39d11e663e7984de"
       }
     },
     {
@@ -1453,7 +1488,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "ce82ef293e6612cac50f5e71614bbf333b75d0f364af9d336a1a452f462b47d8",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "8ba8becbf7a8fcd216a828754116ac64c7babbf5580024c22804b3297910da25"
       }
     },
     {
@@ -1500,7 +1536,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "849c58591a2005518d1a4d502281f3e445545f58e9bfbc8f932fcf4028a187e8"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "849c58591a2005518d1a4d502281f3e445545f58e9bfbc8f932fcf4028a187e8",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "425d7ccaf14b99f2b705b9eb441edb9322ad1fc3dfd5e719a57945ceb916e91c"
       }
     },
     {
@@ -1551,7 +1588,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "e6458a0aff724c3e1a5acae0dcdb2f41dc9067def1ba7e4ac0b30f892c28bec1"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "e6458a0aff724c3e1a5acae0dcdb2f41dc9067def1ba7e4ac0b30f892c28bec1",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "6c38854b36642c42d9946d9ddfc35b567b221b5f84968018e54595cc4cd8da41"
       }
     },
     {
@@ -1606,7 +1644,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "b9d41ba20f95586efdf609dc0cfa74a31070938072e2d7c0abd28cfa19b02148"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "b9d41ba20f95586efdf609dc0cfa74a31070938072e2d7c0abd28cfa19b02148",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "4416e1a8f5b3a1bbe78575d28a118269219f9edee89f587a6616acbb5a26eac3"
       }
     },
     {
@@ -1657,7 +1696,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "8b5b7252211b7251335af417b96682ac1947f4c279d33b3ae63cbc25862ae8ae"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "8b5b7252211b7251335af417b96682ac1947f4c279d33b3ae63cbc25862ae8ae",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "05e153a68390de4d22e70c198862fb730213deb1ba3ff148ae287abac072e70f"
       }
     },
     {
@@ -1696,7 +1736,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "97430d559f3d7e2319141b1c750b961a3e16dc9efadf3aa3a56c77cf8e1c65a2"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "97430d559f3d7e2319141b1c750b961a3e16dc9efadf3aa3a56c77cf8e1c65a2",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "c1a7339f78881b53814b09fb75ed58422affa963e0bac211a4d69adeb2143f05"
       }
     },
     {
@@ -1724,7 +1765,8 @@ window.LISTENING_STUDY = {
       "priorPromptHashes": {
         "ca42f8b2b406302222064e2e204499295d11de08b6e92f51cbae0538845b55cc": "9bead4cbd28c1421712928bf14a9dcfbdaf37cf8b443af72c0d09d3f1eae83e4",
         "2a55c493f6eed13b64792275d60d8c23f43abd7221d14bf291924790ce952c3c": "46a1238fbaa4c3f028903269709ffd5c28c727bcc44abc086dc31739e95ca047",
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "88f89332c25bb37d045304e29984ce0a992b3fcd6709e2e581f027816580026b"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "88f89332c25bb37d045304e29984ce0a992b3fcd6709e2e581f027816580026b",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "614c51e6fdb16e8ed4a600683d135b66a18ca865591844c4344427833bb9e9c8"
       }
     },
     {
@@ -1771,7 +1813,8 @@ window.LISTENING_STUDY = {
         }
       ],
       "priorPromptHashes": {
-        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "cbf97e38b67e2d97d2f64402ba7897f1468eb5295a5d54d8d26f0e4506e6540a"
+        "dc1eb181d4e614fb48cb2bb146308bbbe776d696a5a3e390a3487be8320d188e": "cbf97e38b67e2d97d2f64402ba7897f1468eb5295a5d54d8d26f0e4506e6540a",
+        "bdc7337209822bbe90398efa30eb9884c9090671553bbb94b0858cc600a321ee": "50f6ac976591981c547213936c9df53d2982a6e8f021a5c7663cfdfe29e73cb8"
       }
     }
   ]
